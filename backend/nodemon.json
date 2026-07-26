@@ -1,0 +1,9 @@
+{
+  "watch": [".", "../db"],
+  "ignore": ["node_modules", ".git", "package-lock.json"],
+  "ext": "js,json",
+  "delay": 500,
+  "env": {
+    "NODE_ENV": "development"
+  }
+}
